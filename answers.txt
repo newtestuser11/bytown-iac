@@ -1,0 +1,7 @@
+Q1: Terraform detected that a container was missing and recreated it. Changing infrastructure through code prevents drift and keeps the actual infrastructure consistent with the configuration.
+
+Q2: The terraform.tfstate file is not committed to Git because it may contain sensitive information and stores details specific to the local environment.
+
+Q3: Terraform creates and manages infrastructure, while Ansible configures servers and installs software and services on them.
+
+Q4: The cloud provider is responsible for securing the physical servers, while the customer is responsible for securing the operating system and its updates.
